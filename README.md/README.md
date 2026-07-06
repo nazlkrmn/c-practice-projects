@@ -1,25 +1,22 @@
 # C Programming Exercises
 
-This repository contains my C programming exercises and small projects developed while learning programming fundamentals.
+This repository contains my C programming exercises and small projects developed while improving my programming fundamentals.
 
 ## Topics
 
-- Basic syntax
-- Operators
+- Fundamentals
 - Loops
 - Arrays
-- Functions
-- Pointers
-- Recursion
-- Sorting algorithms
 - Pattern examples
+- Lab exercises
+- Basic algorithms
 
 ## How to Compile
 
 ```bash
 gcc file_name.c -o program
 ./program
+## Author
 
-Author
-Nazlıcan Kirman
+Nazlıcan Kirman  
 Software Engineering Student
