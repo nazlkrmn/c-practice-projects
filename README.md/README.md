@@ -16,6 +16,8 @@ This repository contains my C programming exercises and small projects developed
 ```bash
 gcc file_name.c -o program
 ./program
+```
+
 ## Author
 
 Nazlıcan Kirman  
